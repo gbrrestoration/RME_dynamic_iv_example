@@ -44,7 +44,7 @@ dynamic_iv_example/
 
 - Julia ≥ 1.10
 - A compiled RME model bundle placed at `data/rme_ml_2026_03_14/`
-  (contact the AIMS modelling team if you do not already have this)
+  (contact the RME modelling team at UQ if you do not already have this)
 - `PDP_reef_details.gpkg` placed in `data/` (included in the shared data archive)
 
 ### 2. Activate the environment
