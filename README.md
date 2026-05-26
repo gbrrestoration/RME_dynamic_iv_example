@@ -1,4 +1,4 @@
-# Dynamic Intervention Example
+# RME Dynamic Intervention Example
 
 Demonstrates programmatic interoperation between
 [ADRIA](https://github.com/open-AIMS/ADRIA.jl) /
