@@ -1,0 +1,11 @@
+[deps]
+ADRIA = "7dc409a7-fbe5-4c9d-b3e2-b0c19a6ba600"
+ADRIAMCDA = "dfa1b6a5-c012-494d-82ea-9eaaae5ebba1"
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+GeoDataFrames = "62cb38b5-d8d2-4862-a48e-6a340996859f"
+GeoMakie = "db073c08-6b98-4ee5-b6a4-5efafb3259c6"
+GraphMakie = "1ecd5474-83a3-4783-bb4f-06765db800d2"
+Infiltrator = "5903a43b-9cc3-4c30-8d17-598619ec4e9b"
+ReefModEngine = "f4ffb74a-bba7-4ac3-ad08-f8621d7c6d1d"
+Revise = "295af30f-e4ad-537b-8983-00126c2a3abe"
